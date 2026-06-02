@@ -1,0 +1,26 @@
+{
+  "1095477550": {
+    "btc": [
+      "3HBRPJQzk5M1UAGR15hVFf2ycdUioNu1zF",
+      "37TTwX8uGwjWApXL8GbwU9p7vHoAupCFcw"
+    ],
+    "eth": [
+      "0x4976A4A02f38326660D17bf34b431dC6e2eb2327",
+      "0x3606f0F14828cBF4962A284a4bFF93Bc94b63665",
+      "0xCD531Ae9EFCCE479654c4926dec5F6209531Ca7b",
+      "0xA9Ac43f5b5e38155A288d1A01D2cbc4478E14573",
+      "0xd77743524bB28522ded41418E04da6Ae11aa7d7E"
+    ],
+    "ton": [
+      "UQCC-fDoisH3HK1nilJ4RzTK3Ev0ufkWbLH3E7WdHGB7jPf3"
+    ]
+  },
+  "360873602": {
+    "btc": [],
+    "eth": [
+      "0xC0ffeEBABE5D496B2DDE509f9fa189C25cF29671",
+      "0xBC8A0f5E41857292D12Ef620e2a5895ce65A5Ce0",
+      "0xf584F8728B874a6a5c7A8d4d387C9aae9172D621"
+    ]
+  }
+}
